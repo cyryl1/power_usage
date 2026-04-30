@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Workspace-specific
+campus-power-ui/node_modules/
+campus-power-ui/.next/
+campus-power-ui/.env.local
+campus-power-api/node_modules/
+.dist/
